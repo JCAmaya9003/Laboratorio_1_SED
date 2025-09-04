@@ -1,0 +1,462 @@
+    1  sudo add-apt-repository ppa:yannubuntu/boot-repair
+    2  sudo apt install boot-repair
+    3  sudo add-apt-repository ppa:trebelnik-stefina/grub-customizer
+    4  sudo apt update
+    5  sudo apt install grub-customizer
+    6  ls
+    7  cd Descargas/
+    8  sudo dpkg -i google-chrome-stable_current_amd64.deb 
+    9  sudo apt install curl
+   10  sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
+   11  echo "deb [signed-by=/usr/share/keyrings/brave-browser-archive-keyring.gpg] https://brave-browser-apt-release.s3.brave.com/ stable main"|sudo tee /etc/apt/sources.list.d/brave-browser-release.list
+   12  sudo apt update
+   13  sudo apt install brave-browser
+   14  sudo apt update
+   15  sudo timedatectl set-local-rtc 1
+   16  sudo nautilus
+   17  sudo apt install git 
+   18  sudo apt update
+   19  sudo apt-get remove docker docker-engine docker.io containerd runc
+   20  sudo apt install gnome-terminal
+   21  sudo apt remove docker-desktop
+   22  rm -r $HOME/.docker/desktop
+   23  sudo rm /usr/local/bin/com.docker.cli
+   24  sudo apt purge docker-desktop
+   25  sudo apt-get update
+   26  sudo apt-get install ./docker-desktop-<version>-<arch>.deb
+   27  cd / Descargas/
+   28  ls
+   29  cd Descargas/
+   30  ls
+   31  sudo dpkg -i docker-desktop-4.16.2-amd64.deb 
+   32  sudo apt-get update
+   33  sudo apt-get install ./docker-desktop-4.16.2-amd64.deb 
+   34  sudo apt install qemu-system-x86
+   35  sudo apt-get -y install qemu-system-x86
+   36  sudo apt -y install qemu-system-x86
+   37  sudo apt update
+   38  sudo apt install apt-transport-https ca-certificates curl software-properties-common
+   39  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+   40  sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+   41  apt-cache policy docker-ce
+   42  sudo apt install docker-ce
+   43  sudo systemctl status docker
+   44  ./studio.sh 
+   45  System.setProperty("https.protocols", "TLSv1 TLSv1.1 TLSv1.2 TLSv1.3");
+   46  System.setProperty("https.protocols" "TLSv1 TLSv1.1 TLSv1.2 TLSv1.3");
+   47  System.setProperty("https.protocols", "TLSv1,TLSv1.1,TLSv1.2");
+   48  ./studio.sh 
+   49  java --v
+   50  java -v
+   51  java --version
+   52  javac --version
+   53  sudo docker run hello-word
+   54  sudo docker run hello-wordl
+   55  sudo docker run hello-world
+   56  sudo docker run hello-world 
+   57  sudo docker ps
+   58  sudo docker ps -a
+   59  sudo docker --version
+   60  git config --global --unset credential.helper
+   61  git config show
+   62  git config --show
+   63  git config --global 
+   64  git conf
+   65  git config --list
+   66  git --v
+   67  git config --list --show-origin
+   68  git config --global --list --show-origin
+   69  git config  ---system --global --list --show-origin 
+   70  git config  --system --global --list --show-origin 
+   71  git config  --system --list --show-origin 
+   72  ls
+   73  cd
+   74  git config  --system --global --list --show-origin 
+   75  ls 
+   76  docker info
+   77  docker --version
+   78  sudo apt install default-jre
+   79  egrep -c '(vmx|svm)' /proc/cpuinfo
+   80  kvm-ok
+   81  sudo apt-get install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils
+   82  kvm-ok
+   83  egrep -c '(vmx|svm)' /proc/cpuinfo
+   84  kvm-ok
+   85  history
+   86  sudo nautilus
+   87  sudo gedit /usr/share/applications/Spring.desktop
+   88  sudo nautilus
+   89  sudo apt update
+   90  sudo apt install openjdk-11-jdk
+   91  java -version
+   92  sudo adduser Moviles 
+   93  sudo adduser moviles 
+   94  exit
+   95  ./studio.sh 
+   96  sudo visudo 
+   97  sudo usermod -aG docker ${moviles}
+   98  sudo usermod -aG docker ${USER}
+   99  less /etc/group
+  100  sudo moviles
+  101  sudo su 
+  102  sudo su moviles
+  103  sudo usermod -aG docker moviles
+  104  groups
+  105  sudo su moviles 
+  106  java
+  107  java -v
+  108  java --ersion
+  109  java --version
+  110  javac -v
+  111  javac --version
+  112  sudo apt update
+  113  sudo apt install node js
+  114  sudo apt install nodejs
+  115  node -v
+  116  sudo apt install npm
+  117  sudo apt install curl
+  118  curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+  119  nvm
+  120  exit
+  121  nvm
+  122  nvm install 
+  123  nvm install lasted
+  124  nvm install node
+  125  nodejs
+  126  sudo docker 
+  127  node
+  128  exit
+  129  npm install express-generator -g
+  130  npm unistall express-generator 
+  131  npm uninstall express-generator 
+  132  npm uninstall -g express-generator 
+  133  ls
+  134  cd /home/
+  135  ls
+  136  cd moviles/
+  137  sudo su
+  138  mkdir nc
+  139  cd nc
+  140  touch numerico.py
+  141  code .
+  142  exit
+  143  su admindei
+  144  java --version
+  145  ./idea.sh
+  146  ls
+  147  git config --unser user.name
+  148  git config --unset user.name
+  149  git config --config user.name "HerberthChavez19"
+  150  git config --global user.name "HerberthChavez19"
+  151  git config --global user.email "00116223@uca.edu.sv"
+  152  git user.name
+  153  --help
+  154  help
+  155  git config -l
+  156  git init
+  157  git status
+  158  git add.
+  159  git add .
+  160  git commit -m ":feat: Se agrego el primer commit"
+  161  git remote add origin https://github.com/HerberthChavez19/PrimerParcialPOO_VenturaChavez_00116223.git
+  162  git push origin master
+  163  git add .
+  164  git commit -m ":fix:Se elimino una funcion innecesaria"
+  165  git push
+  166  git push origin master
+  167  exit
+  168  git init
+  169  git add README.me
+  170  git comit -m "Agregando parcial"
+  171  git commit -m "Agregando parcial"
+  172  git branch -M main
+  173  git remote add origin https://github.com/darlyndonis/SegundoParcialPOO_DonisPalma_00083823.git
+  174  git push -u origin main
+  175  git status
+  176  git add .
+  177  git commit -m "Agregando parcial"
+  178  git push origin main
+  179  git status
+  180  git init https://github.com/darlyndonis/SegundoParcialPOO_DonisPalma_00083823.git
+  181  git config --global --list
+  182  git config --global --unset user.name
+  183  git config --global --unset user.email
+  184  git config --global --list
+  185  git config --global user.name "darlyndonis"
+  186  git config --global user.email "00083823@uca.edu.sv"
+  187  git config --global --list
+  188  git init
+  189  https://github.com/darlyndonis/SegundoParcialPOO_DonisPalma_00083823.git
+  190  cd .
+  191  ls
+  192  ls .
+  193  git config --global --unset user.email
+  194  git config --global --unset user.name
+  195  git config --global --list
+  196  git clone https://github.com/DennysRivera/tesis_dashboard.git
+  197  cd tesis_dashboard
+  198  docker compose up
+  199  docker compose up -d
+  200  node seed/seeder.js -i
+  201  docker exec -it backend sh
+  202  docker compose down
+  203  ls
+  204  mkdir mario
+  205  cd mario/
+  206  touch a.cpp
+  207  nano a.cpp 
+  208  code a.cpp 
+  209  g++ a.cpp -o test && ./test
+  210  2
+  211  g++ a.cpp -o test && ./test
+  212  cd 
+  213  rm -rf mario/
+  214  shutdown now
+  215  git clone https://github.com/Cbug18/Llaves.git
+  216  cd Escritorio
+  217  git clone https://github.com/Cbug18/Llaves.git
+  218  cd Escritorio https://github.com/EliasMilian/Laboratorios_SED.git
+  219  cd Escritorio 
+  220  git clone https://github.com/EliasMilian/Laboratorios_SED.git
+  221  sudo brew install gnupg
+  222  gnupg //v
+  223  gnupg --v
+  224  gnupg --version
+  225  gnupg--version
+  226  gnupg --version
+  227  gnubg --version
+  228  gpg --version
+  229  c;ear
+  230  clear
+  231  gpg --full-generate-key
+  232  gpg --output my_revocation_certificate.asc --gen-revoke <key> 
+  233  gpg --output my_revocation_certificate.asc --gen-revoke<key> 
+  234  gpg --output my_revocation_certificate.asc --gen-revoke <key> 
+  235  gpg --list-keys
+  236  [200~gpg --list-secret-keys~
+  237  gpg --list-secret-keys
+  238  [200~gpg --output doc.gpg --export <key>~
+  239  gpg --output doc.gpg --export <key>
+  240  gpg --export-secret-keys --armor <key> > ./my-priv-gpg-key.asc
+  241  gpg --export-secret-keys --armor <key>  ./my-priv-gpg-key.asc
+  242  gpg --output doc.gpg --export 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  243  cd Documents
+  244  gpg --output doc.gpg --export 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  245  ls
+  246  cd ..
+  247  cd Documentos
+  248  gpg --output doc.gpg --export 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  249  gpg --export-secret-keys --armor 18C21DDB869F8946FC2EC698D45FCB0D06944022 > ./my-priv-gpg-key.asc
+  250  gpg --import ~/Downloads/18C21DDB869F8946FC2EC698D45FCB0D06944022.gpg
+  251  gpg --import /home/uca/Escritorio/Llaves/raulkey.gpg 
+  252  gpg --edit-key Polo8308
+  253  gpg --edit-key 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  254  gpg --list-keys
+  255  fpr
+  256  gpg --edit-key 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  257  history > history.txt
+  258  cat history.txt
+  259  gpg --output history.txt.gpg --symmetric history.txt
+  260  cat history.txt.gpg
+  261  cat history.txt.gpg --armor
+  262  --armor
+  263  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc 
+  264  history > historyPublicKey.txt
+  265  cat historyPublicKey.txt
+  266  gpg --output historyPublicKey.txt.gpg --encrypt --recipient
+  267  <email> historyPublicKey.txt
+  268  gpg --output historyPublicKey.txt.gpg --encrypt --recipient
+  269  00092822@uca.edu.sv historyPublicKey.txt
+  270  gpg --output historyPublicKey.txt.gpg --encrypt --recipient 00092822@uca.edu.sv historyPublicKey.txt
+  271  [200~cat historyPublicKey.txt~
+  272  cat historyPublicKey.txt
+  273  gpg --output doc --decrypt doc.gpg
+  274  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc 
+  275  ls
+  276  cd doc
+  277  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc 
+  278  cd
+  279  cd Document
+  280  cd Documentos/
+  281  ls
+  282  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc 
+  283  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv labo1 
+  284  ls
+  285  cd labo1/
+  286  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc 
+  287  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv labo1 
+  288  cd ..
+  289  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc 
+  290  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv labo1 
+  291  cd labo1/
+  292  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc 
+  293  cd ..
+  294  cd
+  295  cd /home/uca/Documentos
+  296  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc
+  297  cd labo1/
+  298  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc
+  299  gpg --output doc.gpg --encrypt --recipient 00092822@uca.edu.sv doc.gpg
+  300  gpg --output doc --decrypt doc.gpg
+  301  gpg --list-keys
+  302  cd ..
+  303  cd Escritorio
+  304  cd laboratorios_SED
+  305  ls
+  306  Laboratorios_SED/
+  307  Laboratorios_SED
+  308  cd Laboratorios_SED
+  309  gpg --list-keys
+  310  gpg --output doc.gpg --export 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  311  cd Labo1/
+  312  gpg --armor --output doc.asc --export 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  313  gpg --export-secret-keys --armor 18C21DDB869F8946FC2EC698D45FCB0D06944022 > ./my-priv-gpg-key.asc
+  314  gpg --edit-key 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  315  $ gpg --output doc.sig --sign doc
+  316  $ gpg --output doc.sig --sign doc.gpg
+  317  $ gpg --output doc.sig --sign doc
+  318  gpg --output doc.gpg --export 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  319  $ gpg --output doc.sig --sign doc
+  320  gpg --output doc.sig --sign doc
+  321  gpg --output doc.sig --sign doc.asc
+  322  gpg --output doc.sig --detach-sig doc
+  323  gpg --verify doc.sig doc
+  324  gpg --output doc.sig --detach-sig doc.asc
+  325  gpg --verify doc.sig doc
+  326  gpg --output doc.sig --detach-sig doc.
+  327  gpg --verify doc.sig doc
+  328  gpg --output doc.sig --sign doc.asc
+  329  gpg --output doc.sig --detach-sig Firma2.txt
+  330  gpg --output doc.sig --detach-sig Firma2
+  331  gpg --output Firma2.txt --detach-sig Firma2.txt
+  332  gpg --output Firma2.txt --detach-sig Firma2
+  333  gpg --verify doc.sig doc
+  334  gpg --verify Firma2.txt Firma2
+  335  clear
+  336  gpg --list-secret-keys --keyid-format=long
+  337  git config --global user.signingkey D45FCB0D06944022
+  338  git config --global commit.gpgsign true
+  339  git config --global tag.gpgSign true
+  340  [ -f ~/.bashrc ] && echo -e '\nexport GPG_TTY=$(tty)' >> ~/.bashrc
+  341  cd ..
+  342  cd...
+  343  git add .
+  344  git commit -m "Laboratorio 1 "
+  345  git config --global user.email "00092822@uca.edu.sv"
+  346  git config --global user.name "EliasMilian"
+  347  git add .
+  348  git commit -m "Laboratorio 1 "
+  349  git push
+  350  ../
+  351  ..cd
+  352  cd ..
+  353  cd Descargas/
+  354  git clone https://github.com/Cbug18/Llaves.git
+  355  gpg --version
+  356  $ gpg --full-generate-key
+  357  $ gpg --delete-keys 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  358  gpg --delete-secret-keys 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  359  $ gpg --delete-keys 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  360  gpg --delete-keys 18C21DDB869F8946FC2EC698D45FCB0D06944022
+  361  gpg --list-keys
+  362  cd Escritorio/Laboratorio1
+  363  $ gpg --list-secret-keys
+  364   gpg --output doc.gpg --export 308C2CFDA6F7B0D13EB76D08332E020095CF53DC
+  365  gpg --list-keys
+  366  $ gpg --armor --output doc.asc --export 308C2CFDA6F7B0D13EB76D08332E020095CF53DC
+  367  $ gpg --import ~/Descargas/raulkey.gpg
+  368  gpg --list-keys
+  369  gpg --edit-key D261F834B93BCE04EDA1881911B9A4AFBE8C624B
+  370  gpg --list-keys
+  371  history > history.txt
+  372  cat history.txt
+  373  $ gpg --output history.txt.gpg --symmetric history.txt
+  374  $ cat history.txt.gpg
+  375  cat historyPublicKey.txt 
+  376  gpg --output historyPublicKey.txt.gpg --encrypt --recipient
+  377  <email> historyPublicKey.txt
+  378  gpg --output historyPublicKey.txt.gpg --encrypt --recipient
+  379  00084020@uca.edu.sv historyPublicKey.txt
+  380  gpg --output historyPublicKey.txt.gpg --encrypt --recipient
+  381  00084020@uca.edu.sv historyPublicKey.txt
+  382  gpg --output historyPublicKey.txt.gpg --encrypt --recipient 00084020@uca.edu.sv historyPublicKey.txt 
+  383  cat historyPublicKey.txt
+  384  cat historyPublicKey.txt.gpg
+  385  gpg --output decrypAsiemtrico --decrypt history.gpg
+  386  gpg --output decrypAsiemtrico --decrypt history.txt.gpg
+  387  cat decrypAsiemtrico 
+  388  gpg --output decrypSimetrico --decrypt historyPublicKey.txt.gpg
+  389  cat decrypSimetrico 
+  390  history > firma.txt
+  391  gpg --output firma.sig --sign firma.txt 
+  392  gpg --output firma.txt --decrypt firma.sig
+  393  gpg --verify firma.txt.sig firma.txt
+  394  gpg --verify firmadetach.sig firmadetach.sig 
+  395  gpg --verify firmadetach.sig firmadetach
+  396  gpg --verify firmadetach.sig firma.txt
+  397  cd ..
+  398  git clone https://github.com/RamirezC33/Laboratorio1.git
+  399  // git config --global --unset user.name
+  400  git config --global --unset user.email
+  401  git config --global user.name RamirezC33
+  402  git config --global user.email 00084020@uca.edu.sv
+  403  cd Laboratorio
+  404  cd Laboratorio1
+  405  gpg --list keys
+  406  history
+  407  gpg --list-key
+  408  privada.txt
+  409  nano privatekey
+  410  ls
+  411  cat publica.asc 
+  412  nano copypublic
+  413  cat privatekey 
+  414  nano copyprivate
+  415  gpg --output sigcopypublic.sig --sign copypublic 
+  416  gpg output sigcopyprivate.sig --detach-sig copyprivate 
+  417  ls
+  418  gpg --output sigcopyprivate.sig --detach-sig copyprivate 
+  419  cuestionario.txt
+  420  history > cuestionario.txt
+  421  gpg --output cuestionario.txt.gpg --symetric cuestionario.txt 
+  422  gpg --output cuestionario.txt.gpg --encrypt --recipient 00084020@uca.edu.sv cuestionario.txt 
+  423  gpg --list-key
+  424  gpg --armor --export 308C2CFDA6F7B0D13EB76D08332E020095CF53DC
+  425  git config --global user.signingkey 308C2CFDA6F7B0D13EB76D08332E020095CF53DC
+  426  git commit -S -m "Laboratorio 1"
+  427  git add .
+  428  git commit -S -m "Laboratorio 1"
+  429  git push
+  430  git add .
+  431  git commit -S -m "Laboratorio 1"
+  432  git add. 
+  433  git add .
+  434  git commit -S -m "Laboratorio 1 Sign"
+  435  git branch --unset-upstream
+  436  git commit -S -m "Laboratorio 1 Sign"
+  437  git add .
+  438  git commit -S -m "Laboratorio 1 Sign"
+  439  git push 
+  440  set-upstream origin main
+  441  git push --set-upstream origin main
+  442  gpg //version
+  443  gpg --version
+  444  gpg --full-generate-key
+  445  9CE576DAD64EE470273E92D1D10FB3BCCD530321
+  446  gpg --output my_revocation_certificate.asc --gen-revoke 9CE576DAD64EE470273E92D1D10FB3BCCD530321
+  447  gpg --list-keys
+  448  gpg --delete-secret-keys 308C2CFDA6F7B0D13EB76D08332E020095CF53DC
+  449  gpg --delete-keys 308C2CFDA6F7B0D13EB76D08332E020095CF53DC
+  450  cd ./Documentos
+  451  cd /labo1SED
+  452  cd ./labo1SED
+  453  gpg --delete-keys D261F834B93BCE04EDA1881911B9A4AFBE8C624B
+  454  gpg --list-keys
+  455  gpg --output doc.gpg --export 9CE576DAD64EE470273E92D1D10FB3BCCD530321
+  456  gpg --armor --output doc.asc --export 9CE576DAD64EE470273E92D1D10FB3BCCD530321
+  457  gpg --export-secret-keys --armor 9CE576DAD64EE470273E92D1D10FB3BCCD530321
+  458  gpg --import /raulkey.gpg
+  459  gpg --import raulkey.gpg
+  460  gpg --list-keys
+  461  gpg --output doc.gpg --symmetric doc
+  462  history > history.txt
